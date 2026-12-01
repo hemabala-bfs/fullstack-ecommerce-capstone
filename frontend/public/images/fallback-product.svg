@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#0F172A"/>
+  <rect x="40" y="40" width="720" height="520" rx="24" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+  <circle cx="400" cy="260" r="76" fill="#312E81" stroke="#6366F1" stroke-width="4"/>
+  <path d="M368 272L392 246L414 268L428 254L444 272H368Z" fill="#C7D2FE"/>
+  <circle cx="384" cy="238" r="9" fill="#C7D2FE"/>
+  <text x="400" y="388" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600">ShopSphere Product Preview</text>
+  <text x="400" y="422" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="16">Image preview unavailable — fallback asset active</text>
+</svg>
